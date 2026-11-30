@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T08:12:31.867Z",
+  "generated_at": "2026-11-30T09:20:28.394Z",
   "summary": {
-    "reachable": 25,
+    "reachable": 22,
     "restricted": 0,
-    "unreachable": 0
+    "unreachable": 3
   },
   "results": [
     {
@@ -14,9 +14,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://kkso.net",
-      "response_ms": 758,
+      "response_ms": 883,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.185Z",
+      "checked_at": "2026-11-30T09:20:01.616Z",
       "error": null
     },
     {
@@ -26,9 +26,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://pansou.de",
-      "response_ms": 829,
+      "response_ms": 942,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.228Z",
+      "checked_at": "2026-11-30T09:20:01.675Z",
       "error": null
     },
     {
@@ -38,22 +38,22 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://gugeso.com/",
-      "response_ms": 2727,
+      "response_ms": 2996,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:19.223Z",
+      "checked_at": "2026-11-30T09:20:03.744Z",
       "error": null
     },
     {
       "url": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
       "name": "VMA",
       "category": "iptv",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://pan.ezv.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
-      "response_ms": 1729,
-      "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.832Z",
-      "error": null
+      "status": "unreachable",
+      "http_status": null,
+      "final_url": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
+      "response_ms": null,
+      "attempts": 2,
+      "checked_at": "2026-11-30T09:20:25.071Z",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
@@ -62,9 +62,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-      "response_ms": 99,
+      "response_ms": 159,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.353Z",
+      "checked_at": "2026-11-30T09:20:00.748Z",
       "error": null
     },
     {
@@ -74,9 +74,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://www.xn--sss604efuw.cc/",
-      "response_ms": 626,
+      "response_ms": 461,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.741Z",
+      "checked_at": "2026-11-30T09:20:00.909Z",
       "error": null
     },
     {
@@ -86,9 +86,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.cilixiong.org",
-      "response_ms": 374,
+      "response_ms": 251,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.081Z",
+      "checked_at": "2026-11-30T09:20:01.078Z",
       "error": null
     },
     {
@@ -98,9 +98,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://ciligou.net",
-      "response_ms": 253,
+      "response_ms": 380,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.966Z",
+      "checked_at": "2026-11-30T09:20:01.290Z",
       "error": null
     },
     {
@@ -110,9 +110,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.mjf2020.com",
-      "response_ms": 990,
+      "response_ms": 992,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.732Z",
+      "checked_at": "2026-11-30T09:20:01.930Z",
       "error": null
     },
     {
@@ -122,9 +122,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://subhd.tv",
-      "response_ms": 685,
+      "response_ms": 765,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.083Z",
+      "checked_at": "2026-11-30T09:20:01.468Z",
       "error": null
     },
     {
@@ -134,22 +134,22 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://assrt.net",
-      "response_ms": 737,
+      "response_ms": 1167,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.090Z",
+      "checked_at": "2026-11-30T09:20:01.803Z",
       "error": null
     },
     {
       "url": "https://ys.cxkjg.cn/api/provide/tvbox",
       "name": "创享影视接口",
       "category": "tvbox",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "unreachable",
+      "http_status": null,
       "final_url": "https://ys.cxkjg.cn/api/provide/tvbox",
-      "response_ms": 15761,
-      "attempts": 1,
-      "checked_at": "2026-11-29T08:12:31.866Z",
-      "error": null
+      "response_ms": null,
+      "attempts": 2,
+      "checked_at": "2026-11-30T09:20:28.393Z",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "http://itv666.cc/aowu/config.webp",
@@ -158,9 +158,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://www.xn--nsr30b.cc/",
-      "response_ms": 2498,
+      "response_ms": 4897,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:18.607Z",
+      "checked_at": "2026-11-30T09:20:05.324Z",
       "error": null
     },
     {
@@ -170,9 +170,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://xhztv.top/4k.json",
-      "response_ms": 155,
+      "response_ms": 180,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.253Z",
+      "checked_at": "2026-11-30T09:20:00.588Z",
       "error": null
     },
     {
@@ -182,9 +182,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://xhztv.top/xhz/",
-      "response_ms": 296,
+      "response_ms": 323,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.398Z",
+      "checked_at": "2026-11-30T09:20:00.732Z",
       "error": null
     },
     {
@@ -194,9 +194,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://xhztv.top/dc/",
-      "response_ms": 299,
+      "response_ms": 324,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.399Z",
+      "checked_at": "2026-11-30T09:20:00.732Z",
       "error": null
     },
     {
@@ -206,9 +206,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://szyyds.cn/tv/x.json",
-      "response_ms": 1566,
+      "response_ms": 3286,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.675Z",
+      "checked_at": "2026-11-30T09:20:03.716Z",
       "error": null
     },
     {
@@ -218,9 +218,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://xmbjm.fh4u.org/dc.txt",
-      "response_ms": 604,
+      "response_ms": 220,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.712Z",
+      "checked_at": "2026-11-30T09:20:00.636Z",
       "error": null
     },
     {
@@ -230,9 +230,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://ztha.top/TVBox/GYCK.json",
-      "response_ms": 1808,
+      "response_ms": 1842,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.916Z",
+      "checked_at": "2026-11-30T09:20:02.264Z",
       "error": null
     },
     {
@@ -242,9 +242,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://www.y456y.com",
-      "response_ms": 1031,
+      "response_ms": 1073,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:17.131Z",
+      "checked_at": "2026-11-30T09:20:01.499Z",
       "error": null
     },
     {
@@ -254,9 +254,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://6800.kstore.vip/fish.json",
-      "response_ms": 597,
+      "response_ms": 529,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.706Z",
+      "checked_at": "2026-11-30T09:20:00.937Z",
       "error": null
     },
     {
@@ -266,9 +266,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
-      "response_ms": 380,
+      "response_ms": 381,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.495Z",
+      "checked_at": "2026-11-30T09:20:00.827Z",
       "error": null
     },
     {
@@ -278,22 +278,22 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://raw.liucn.cc/box/m.json",
-      "response_ms": 317,
+      "response_ms": 279,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.426Z",
+      "checked_at": "2026-11-30T09:20:00.703Z",
       "error": null
     },
     {
       "url": "http://肥猫.net/",
       "name": "肥猫配置",
       "category": "tvbox",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "unreachable",
+      "http_status": null,
       "final_url": "http://xn--z7x900a.net/",
-      "response_ms": 2008,
-      "attempts": 1,
-      "checked_at": "2026-11-29T08:12:18.123Z",
-      "error": null
+      "response_ms": null,
+      "attempts": 2,
+      "checked_at": "2026-11-30T09:20:14.227Z",
+      "error": "HTTP 522"
     },
     {
       "url": "http://www.饭太硬.net/tv",
@@ -302,9 +302,9 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "http://www.xn--sss604efuw.net/",
-      "response_ms": 746,
+      "response_ms": 1297,
       "attempts": 1,
-      "checked_at": "2026-11-29T08:12:16.861Z",
+      "checked_at": "2026-11-30T09:20:01.742Z",
       "error": null
     }
   ]
